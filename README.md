@@ -44,9 +44,9 @@ Or entertain yourself by throwing rocks around while your villagers question you
 
 Every villager has a life. Every decision has consequences. Every civilization has a breaking point.
 
-![Bread, supplies and a lit oven at the bakery](Captures/WorkingBakery.png)
-
-*Bread, supplies and a lit oven at the bakery*
+| Bakery | Fish smokehouse | Butcher |
+|:---:|:---:|:---:|
+| [![Bread and a lit oven at the bakery](Captures/WorkingBakery.png)](Captures/WorkingBakery.png) | [![Shoreline smokehouse and fish rack](Captures/Smokehouse.png)](Captures/Smokehouse.png) | [![The butcher's shop and meat counter](Captures/Butcher.png)](Captures/Butcher.png) |
 
 Look after your people and they may build a thriving civilization in your honour.
 
