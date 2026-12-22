@@ -24,13 +24,13 @@ They decide where to live, what to build, which professions to pursue, when to w
 
 **You are their god.**
 
-![A touch on the water scatters the fish just as the fisherman casts.](Captures/Fish.gif)
+![A touch on the water scatters the fish just as the fisherman casts.](Captures/Fishing-orbit-fd994b78da.gif)
 
 *A touch on the water scatters the fish just as the fisherman casts.*
 
 Earn their Belief. Gather their Influence. Answer their prayers. Shape their environment. Help them discover better ways to survive and prosper.
 
-![Six seconds of rain over the wheat fields from a single Water miracle.](Captures/Water.gif)
+![Six seconds of rain over the wheat fields from a single Water miracle.](Captures/Water-rain-0a5fa1b595.gif)
 
 *Six seconds of rain over the wheat fields from a single Water miracle.*
 
