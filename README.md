@@ -50,11 +50,11 @@ Every villager has a life. Every decision has consequences. Every civilization h
 
 Look after your people and they may build a thriving civilization in your honour.
 
-![Villagers at the loom](Captures/Weavers.png)
+![Villagers at the loom](Captures/Weavers.gif)
 
 *Villagers at the loom*
 
-![Cattle in the village pasture](Captures/Grazing.png)
+![Cattle in the village pasture](Captures/Grazing.gif)
 
 *Cattle in the village pasture*
 
