@@ -24,15 +24,15 @@ They decide where to live, what to build, which professions to pursue, when to w
 
 **You are their god.**
 
-![Fishing along the island shore](Captures/Fish.gif)
+![A touch on the water scatters the fish just as the fisherman casts.](Captures/Fish.gif)
 
-*Fishing along the island shore*
+*A touch on the water scatters the fish just as the fisherman casts.*
 
 Earn their Belief. Gather their Influence. Answer their prayers. Shape their environment. Help them discover better ways to survive and prosper.
 
-![The Water miracle over the wheat fields](Captures/Water.gif)
+![Six seconds of rain over the wheat fields from a single Water miracle.](Captures/Water.gif)
 
-*The Water miracle over the wheat fields*
+*Six seconds of rain over the wheat fields from a single Water miracle.*
 
 Plant forests, water crops, move mountains, redirect rivers and deliver miracles to those who need them most.
 
